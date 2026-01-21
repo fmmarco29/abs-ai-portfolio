@@ -1,0 +1,224 @@
+Skip to main content.
+
+
+
+
+AI Solution Architect
+Warrington, Cheshire, United Kingdom
+
+JOB DESCRIPTION
+ABS is seeking an exceptional Artificial Intelligence (AI)
+Solution Architect to join us full-time. In this role, you will
+partner closely with ABS sales teams and clients to uncover
+business needs, shape AI consulting solutions across our full
+services portfolio, and help win and launch strategic
+engagements. You will lead solutioning and pre-sales
+discussions, design AI-led approaches that are feasible and
+differentiated, and ensure a smooth transition from
+opportunity to early delivery. While you will contribute to
+select engagements, your primary focus will be client-facing
+architecture, consultative sales support, and coordination
+with our AI Center of Excellence to drive new services and IP.
+What You Will Do
+Lead consultative discovery sessions with clients and ABS
+sales teams to identify AI opportunities across strategy,
+assistants, custom models, process optimization, policy
+optimization, and data standardization.
+Architect end-to-end AI consulting solutions, translating
+client objectives into clear approaches, roadmaps, and
+high-level technical designs.
+Shape and review proposals, SOWs, and presentations to
+ensure they are technically sound, clearly scoped, and
+aligned with client value and risk considerations.
+Partner with delivery and operations teams to ensure a
+smooth handoff from pre-sales to execution, including
+solution walkthroughs, resourcing assumptions, and
+risk/issue identification.
+Maintain ongoing engagement with clients during early
+project phases to validate that delivered approaches meet
+expectations and adjust solution design as needed.
+Collaborate with the AI Center of Excellence to
+communicate market and client requirements, informing
+the development of new services, solution patterns, and
+reusable assets.
+Represent ABS AI capabilities in strategic client meetings,
+conferences, and internal forums, serving as a trusted
+advisor on AI strategy and architecture.
+Contribute to internal best practices, playbooks, and
+reference architectures that accelerate consistent, highquality AI consulting delivery.
+
+
+
+Skip to main content.
+
+What You Will Need
+Education and Experience
+Bachelor’s degree in Computer Science, Data Science,
+Engineering, Information Systems, or a related field;
+advanced degree preferred.
+7+ years of overall professional experience, including 5+
+years in consulting roles focused on AI, data, or advanced
+analytics solutions.
+Proven track record leading solution architecture and presales for AI/ML or data-driven engagements, including
+discovery, scoping, and proposal development.
+Experience working with enterprise clients on complex,
+multi-stakeholder initiatives involving AI strategy, analytics,
+or digital transformation, preferably in regulated or
+compliance-driven environments.
+Hands-on exposure to at least one major cloud platform
+(AWS, Azure, or GCP) and its AI/ML services in production
+or client-facing settings.
+Knowledge, Skills, and Abilities
+Deep understanding of modern AI/ML concepts, including
+generative AI, large language models (LLMs), NLP, RAGstyle architectures, and traditional ML (classification,
+prediction, optimization).
+Strong command of solution architecture for AI systems,
+including data pipelines, model serving, integration with
+enterprise systems, and non-functional requirements
+(security, scalability, performance).
+Demonstrated ability to conduct consultative sales
+conversations—eliciting requirements, framing business
+problems, and crafting compelling AI solution narratives
+for technical and non-technical stakeholders.
+Hands-on familiarity with AI and data platforms and tools
+(e.g., Azure AI / OpenAI, AWS AI/ML services, Google Vertex
+AI, Python-based ML ecosystems) sufficient to credibly
+validate solution feasibility.
+Solid understanding of data management for AI, including
+data quality, metadata, taxonomies/ontologies, tagging of
+unstructured content, and implications for model
+performance and governance.
+Experience designing AI solutions for process optimization,
+knowledge management (policies/procedures), and
+decision support in enterprise environments.
+Strong written communication skills for authoring
+proposals, SOWs, solution overviews, and client-facing
+documentation that clearly articulate value, scope, and
+risExcellent stakeholder management and facilitation
+skills, with a history of working alongside sales, delivery,
+and product/COE teams to align on client needs and
+solution direction.
+Awareness of AI risk, ethics, and governance
+considerations, with the ability to incorporate them into
+solution designs and client discussions.
+
+Skip to main content.
+
+Reporting Relationships:
+This role reports to the AI Consulting Practice Lead and does
+not initially include direct reports.
+ABOUT US
+We set out more than 160 years ago to promote the security
+of life and property at sea and preserve the natural
+environment. Today, we remain true to our mission and
+continue to support organizations facing a rapidly evolving
+seascape of challenging regulations and new technologies.
+Through it all, we are anchored by a vision and mission that
+help our clients find clarity in uncertain times.
+ABS is a global leader in marine and offshore classification
+and other innovative safety, quality, and environmental
+services. We’re at the forefront of supporting the global
+energy transition at sea, the application of remote and
+autonomous marine systems, cutting-edge technical
+solutions, and many more exciting advancements. Our
+commitment to safety, reliability, and efficiency is everpresent, guiding our clients to safer and more efficient
+operations.
+Equal Opportunity
+The ABS Group of Companies is committed to the equal
+employment opportunity of its employees and prohibits
+discrimination against any employee or qualified applicant
+based on race, color, creed, religion, national origin, sex,
+gender identity, age, disability, marital status, sexual
+orientation, citizenship status or veteran status, or other nonwork-related characteristics that may be protected under the
+law of the Federal Government or specific state employment
+laws.
+Notice
+ABS and Affiliated Companies (ABS) will not pay a fee to any
+third-party agency without a valid ABS Master Service
+Agreement (MSA) authorized and signed by Human
+Resources. Any resume, CV, application, or other forms of
+candidate submission provided to any employee of ABS
+without a valid MSA on file will be considered property of
+ABS, and no fee will be paid.
+Other
+This job description is not intended, and should not be
+construed, to be an all-inclusive list of responsibilities, skills,
+efforts or working conditions associated with the job of the
+incumbent. It is intended to be an accurate reflection of the
+principal job elements essential for making a fair decision
+regarding the pay structure of the job. #ogjs
+
+Skip to main content.
+
+APPLY NOW
+
+JOB INFO
+Job Identification
+
+3906
+
+Job Category
+
+Operations
+
+Posting Date
+
+01/14/2026, 04:38 PM
+
+Job Schedule
+
+Full time
+
+Locations
+
+ EQE House, The Beacons,
+Warrington, WA3 6WJ, GB
+
+ 111 Old Broad Street, London,
+EC2N 1AP, GB
+
+Legend
+
+© MapTiler © OpenStreetMap contributo
+rs | © Oracle Corporation Terms Legal N
+otices
+
+Similar Jobs
+Software Engineer, Applied AI
+Knoxville, TN, United States and 2 more •
+Posted on 11/14/2025 •
+
+
+
+
+
+
+
+
+
+ TRENDING
+
+Artificial Intelligence (AI) Consultant
+Warrington, Cheshire, United Kingdom and
+1 more • Posted on 01/15/2026
+
+Software Engineer, Applied Artificial
+Intelligence (AI)
+Warrington, Cheshire, United Kingdom and
+1 more • Posted on 01/12/2026
+
+
+
+
+
+Project Manager - AI Projects
+Warrington, Cheshire, United Kingdom •
+Posted on 01/14/2026
+
+
+
+
+
+SEE MORE JOBS
+
+

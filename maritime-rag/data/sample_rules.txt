@@ -1,0 +1,18 @@
+ABS RULES FOR BUILDING AND CLASSING STEEL VESSELS (SAMPLE EXCERPT)
+
+Section 1: General Requirements
+1.1 Classification
+Vessels built and classed in accordance with the following Rules will be assigned a classification by ABS.
+
+1.2 Structural Integrity
+The hull structure is to be designed for the loads specified in Part 3. Scantlings are to be determined based on the ultimate strength and fatigue criteria outlined in Section 5.
+
+3.4 Materials
+Steel used in the construction of the hull must comply with the requirements for 'Higher-Strength Hull Structural Steel' as defined in Part 2, Chapter 1. Minimum yield strength shall not be less than 315 N/mm^2.
+
+5.7 Welding
+All main longitudinal structural members are to be welded using full-penetration welds. Inspection shall be performed using Ultrasonic Testing (UT) or Radiographic Testing (RT) in accordance with Section 8.
+
+SOLAS CHAPTER II-1: CONSTRUCTION – STRUCTURE, SUBDIVISION AND STABILITY, MACHINERY AND ELECTRICAL INSTALLATIONS
+Regulation 3-1: Structural, mechanical and electrical requirements for ships.
+Ships shall be designed, constructed and maintained in compliance with the structural, mechanical and electrical requirements of a classification society which is recognized by the Administration.

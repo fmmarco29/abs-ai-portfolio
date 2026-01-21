@@ -1,0 +1,16 @@
+neo4j==5.16.0
+langchain==0.1.0
+langchain-community==0.0.13
+langchain-openai==0.0.5
+llama-index==0.9.48
+chromadb==0.4.22
+openai==1.12.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+networkx==3.2.1
+matplotlib==3.8.2
+numpy==1.26.3
+pandas==2.1.4
+pytest==7.4.4
+black==24.1.1
+pylint==3.0.3
